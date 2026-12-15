@@ -1,0 +1,20 @@
+---
+layout: default
+title: Publications
+section: publications
+permalink: /publications/
+---
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / Publications</p><h1 class="pt">Publications</h1>
+<p class="intro">Publications from the CSEP community.</p>
+<div class="flt"><input type="search" placeholder="Filter by author, title, journal or year" aria-label="Filter publications" data-q><span data-c></span></div>
+<div data-pl>{% assign gs = site.data.publications | group_by: "y" %}{% for g in gs %}<section data-yr><h2 class="yr">{{ g.name }}</h2>{% for p in g.items %}{% if p.items %}<details class="pub iss" data-p><summary>{{ p.t }} <span class="src">{{ p.items.size }} papers</span></summary><ol>{% for i in p.items %}<li data-i>{{ i.t }}. <a href="{{ i.u }}">{{ i.u | remove: "https://doi.org/" | prepend: "doi:" }}</a></li>{% endfor %}</ol></details>{% else %}<div class="pub" data-p>{{ p.t }}. {% if p.u contains "doi.org" %}<a href="{{ p.u }}">{{ p.u | remove: "https://doi.org/" | prepend: "doi:" }}</a>{% else %}<a href="{{ p.u }}">{{ p.u }}</a>{% endif %}</div>{% endif %}{% endfor %}</section>{% endfor %}</div>
+<script>
+(()=>{const q=document.querySelector("[data-q]"),c=document.querySelector("[data-c]"),T=e=>e.textContent.toLowerCase();
+const draw=()=>{const s=q.value.trim().toLowerCase();let n=0,N=0;
+document.querySelectorAll("[data-yr]").forEach(y=>{let any=false;y.querySelectorAll("[data-p]").forEach(p=>{const it=p.querySelectorAll("[data-i]");
+if(it.length){const head=T(p.querySelector("summary"))+" "+T(y.querySelector("h2"));let k=0;it.forEach(i=>{N++;const ok=!s||head.includes(s)||T(i).includes(s);i.hidden=!ok;if(ok)k++});p.hidden=!k;if(s&&k)p.open=true;if(!s)p.open=false;n+=k;any=any||!!k}
+else{N++;const ok=!s||(T(p)+" "+T(y.querySelector("h2"))).includes(s);p.hidden=!ok;if(ok){n++;any=true}}});y.hidden=!any});c.textContent=n+" of "+N+" papers"};
+q.addEventListener("input",draw);draw()})();
+</script>
+</div>

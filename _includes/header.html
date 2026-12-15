@@ -1,27 +1,12 @@
-<header class="site-header">
-  <div class="wrapper">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-    <nav class="site-nav">
-      <div class="trigger">
-        <ul class="main-menu">
-          {% for item in site.data.navigation %}
-            <li class="menu-item {% if item.subitems %}has-children{% endif %}">
-              <a class="page-link" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-              
-              <!-- Check for nested subitems -->
-              {% if item.subitems %}
-                <ul class="dropdown-menu">
-                  {% for subitem in item.subitems %}
-                    <li>
-                      <a class="page-link" href="{{ subitem.url | relative_url }}">{{ subitem.title }}</a>
-                    </li>
-                  {% endfor %}
-                </ul>
-              {% endif %}
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </nav>
-  </div>
-</header>
+<header class="mast"><div class="wrap"><a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/csep_logo.svg' | relative_url }}" alt="CSEP, Collaboratory for the Study of Earthquake Predictability" width="237" height="88"></a>
+  <nav class="mnav" aria-label="Main">{% assign s = page.section %}
+  <a href="{{ '/about/' | relative_url }}"{% if s == 'about' %} class="cur"{% endif %}>About</a>
+  <div class="dd"><a href="{{ '/experiments/' | relative_url }}" aria-haspopup="true"{% if s == 'experiments' %} class="cur"{% endif %}>Experiments <span aria-hidden="true">▾</span></a><div class="ddm">
+  {% for g in site.data.groups %}{% assign es = site.data.experiments | where: "g", g %}{% if es.size > 0 %}<span class="ddg">{{ g }}</span>{% for e in es %}<a href="{{ e.url | relative_url }}">{{ e.t }} {% if e.c == 'pre' %}<span class="chip pre">{{ e.st }}</span>{% endif %}<small>{{ e.r }} · {{ e.s }}</small></a>{% endfor %}{% endif %}{% endfor %}
+  <a class="all" href="{{ '/experiments/' | relative_url }}">All experiments</a></div></div>
+  <a href="{{ '/forecasts/' | relative_url }}"{% if s == 'forecasts' %} class="cur"{% endif %}>Forecasts</a>
+  <a href="{{ '/software/' | relative_url }}"{% if s == 'software' %} class="cur"{% endif %}>Software</a>
+  <a href="{{ '/people/' | relative_url }}"{% if s == 'people' %} class="cur"{% endif %}>People</a>
+  <a href="{{ '/publications/' | relative_url }}"{% if s == 'publications' %} class="cur"{% endif %}>Publications</a>
+  <a href="{{ '/news/' | relative_url }}"{% if s == 'news' %} class="cur"{% endif %}>News</a>
+  <a href="{{ '/about/#contact' | relative_url }}">Contact</a></nav></div></header>

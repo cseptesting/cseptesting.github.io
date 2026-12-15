@@ -1,0 +1,7 @@
+usgs: {s: "USGS", t: "Can you predict earthquakes?", u: "https://www.usgs.gov/faqs/can-you-predict-earthquakes"}
+usgs2: {s: "USGS", t: "What is the difference between earthquake early warning, forecasts, probabilities and prediction?", u: "https://www.usgs.gov/faqs/what-difference-between-earthquake-early-warning-earthquake-forecasts-earthquake-probabilities"}
+jordan: {s: "Jordan, SRL 2006", t: "Earthquake predictability, brick by brick", u: "https://doi.org/10.1785/gssrl.77.1.3"}
+icef: {s: "ICEF, Annals of Geophysics 2011", t: "Operational earthquake forecasting: state of knowledge and guidelines for utilization", u: "https://doi.org/10.4401/ag-5350"}
+mizrahi: {s: "Mizrahi et al., Reviews of Geophysics 2024", t: "Developing, testing, and communicating earthquake forecasts: current practices and future directions", u: "https://doi.org/10.1029/2023RG000823"}
+bayona: {s: "Bayona et al., Nature Communications 2026", t: "Select earthquake forecasting models demonstrate consistency with prospective decadal observations in California", u: "https://doi.org/10.1038/s41467-026-76243-7"}
+schor: {s: "Schorlemmer et al., SRL 2018", t: "The Collaboratory for the Study of Earthquake Predictability: achievements and priorities", u: "https://doi.org/10.1785/0220180053"}

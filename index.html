@@ -1,0 +1,122 @@
+---
+layout: default
+title: Home
+---
+
+  <section class="hero">
+    <img src="{{ site.baseurl }}/assets/images/hero.jpg" alt="">
+    <div class="wrap">
+      <h1>Collaboratory for the Study of Earthquake Predictability</h1>
+      <p class="lead">CSEP is a global community of scientists working to improve earthquake forecasting, through open testing and shared tools.</p>
+      <div class="btns"><a class="btn pri" href="{{ '/about/#how' | relative_url }}">Read the testing standards</a><a class="btn" href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}">Join an experiment</a></div>
+    </div>
+    <span class="credit">M5+ earthquakes 1976–2025: USGS ComCat</span>
+  </section>
+
+  <div class="wrap">
+    <div class="box">
+      <div><span class="src">Community</span><h2>Research groups on four continents</h2><p>Research groups and testing centres in North America, Europe, Asia and the Pacific share data, models and code.</p><a href="{{ '/about/#institutions' | relative_url }}">People and institutions</a></div>
+      <div><span class="src">Method</span><h2>Open, rigorous methods</h2><p>Every forecast is fixed before the test starts, then compared with the earthquakes that follow, using the same data and tests for all.</p><a href="{{ '/about/#how' | relative_url }}">Testing standards</a></div>
+      <div><span class="src">Purpose</span><h2>Evidence, not controversy</h2><p>Independent tests show which forecasts work, so agencies and the public can rely on evidence instead of claims.</p><a href="{{ '/experiments/' | relative_url }}">Experiments and results</a></div>
+    </div>
+
+    <section class="sec" id="news" aria-labelledby="nw-h">
+      <h2 id="nw-h" class="sh">Latest news</h2>
+      {% assign hp = site.posts | where_exp: "p", "p.short" %}
+      <ul class="hnews">{% for p in hp limit:4 %}{% if p.content contains '<p' %}{% assign u = p.url | relative_url %}{% else %}{% assign u = p.links[0].url %}{% endif %}
+        <li><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%b %Y' }}</time><div><h3><a href="{{ u }}">{{ p.title }}</a></h3><p>{{ p.short }}</p><span class="au"><img src="{{ p.photo | relative_url }}" width="24" height="24" alt=""{% if p.photo contains 'globe' %} class="glb"{% endif %}>{{ p.author_label }}</span></div></li>{% endfor %}
+      </ul>
+      <p class="all"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+    </section>
+
+    <div class="pn sec">
+      <section class="primer" aria-labelledby="pr-h">
+        <h2 id="pr-h">Earthquake forecasting: five questions</h2>
+        <div class="qtabs" role="tablist" aria-label="Questions" data-q>{% for q in site.data.primer %}<button role="tab" id="q-{{ forloop.index0 }}" aria-controls="qa-{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}>{{ q.q }}</button>{% endfor %}</div>
+        <div class="ans">{% for q in site.data.primer %}
+          <div class="pane{% unless forloop.first %} off{% endunless %}" role="tabpanel" id="qa-{{ forloop.index0 }}" aria-labelledby="q-{{ forloop.index0 }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}><p>{{ q.a }}</p><p class="more">Sources: {% for k in q.s %}{% assign s = site.data.sources[k] %}<a href="{{ s.u }}">{{ s.t }}</a> ({{ s.s }}){% unless forloop.last %}; {% endunless %}{% endfor %}</p></div>{% endfor %}
+        </div>
+      </section>
+      <section class="inv"><h2>Get involved</h2>
+        <div class="cards one">
+          <a class="card" href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}">Italy Forecasting Experiment: open call</a>
+          <a class="card" href="{{ '/experiments/' | relative_url }}">Experiment dashboards: live results</a>
+          <a class="card" href="{{ '/forecasts/' | relative_url }}">California next-day forecast archive</a>
+          <a class="card" href="https://github.com/cseptesting/floatcsep"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Contribute to floatCSEP</a>
+          <a class="card" href="{{ '/about/#contact' | relative_url }}">Contact us</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="sec" id="regions" aria-labelledby="rg-h">
+      <h2 id="rg-h" class="sh">Testing regions</h2>
+      <div class="reg">
+        <div class="mapbox" data-map><img src="{{ site.baseurl }}/assets/images/seis.jpg" alt="World map of M5+ earthquakes, 1976 to 2025, with CSEP testing regions outlined" width="2400" height="1097" data-seis></div>
+        <div class="rside">
+          <div class="rlist" data-rl></div>
+          <div class="rinfo" data-ri aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="software"><h2 class="sh">Evaluate a forecast with pyCSEP</h2>
+      <div class="sw2">
+        <pre class="code" data-code></pre>
+        <div class="tools">
+          <div><h3><a href="https://docs.cseptesting.org">pyCSEP</a> <span class="st">v0.8.2</span></h3><p>The reference implementation of CSEP forecast formats, catalogues and statistical tests.</p><p class="links"><a href="https://docs.cseptesting.org"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>Docs</a><a href="https://github.com/cseptesting/pycsep"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://pypi.org/project/pycsep/"><svg class="ico" aria-hidden="true"><use href="#i-pypi"/></svg>PyPI</a></p></div>
+          <div><h3><a href="https://floatcsep.readthedocs.io">floatCSEP</a> <span class="st">v0.6.1</span></h3><p>Deploys complete, reproducible forecasting experiments, from models to reports.</p><p class="links"><a href="https://floatcsep.readthedocs.io"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>Docs</a><a href="https://github.com/cseptesting/floatcsep"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://pypi.org/project/floatcsep/"><svg class="ico" aria-hidden="true"><use href="#i-pypi"/></svg>PyPI</a></p></div>
+          <p class="ver"><a href="https://github.com/cseptesting"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>github.com/cseptesting</a></p>
+        </div>
+      </div>
+      <p class="all"><a href="https://docs.cseptesting.org">pyCSEP tutorials</a></p>
+    </section>
+
+    <section class="sec"><h2 class="sh">Further reading</h2>
+      <div class="reads">{% for r in site.data.reading %}{% assign s = site.data.sources[r.k] %}<a class="read" href="{{ s.u }}"><span class="src">{{ s.s }}</span><h3>{{ s.t }}</h3><p>{{ r.d }}</p></a>{% endfor %}</div>
+      <p class="all"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+    </section>
+  </div>
+
+<script>
+const regions=[
+ {k:"California",b:[71.31,22.56,4.4,7.88],t:"Next-day forecasts, 2007–2018",u:"{{ site.baseurl }}/forecasts/",d:[["Time-dependent results","{{ site.baseurl }}/experiments/california-td/"],["RELM results","{{ site.baseurl }}/experiments/relm/"]],f:[["Testing centre","Statewide California Earthquake Center (SCEC)"],["Archive","51,625 next-day forecasts from 27 models, openly available"],["Result","About 95% of the models matched the number and magnitudes of later earthquakes, and about two-thirds their locations (Bayona et al., 2026)"]]},
+ {k:"Europe",d:[["ESHM20 testing","{{ site.baseurl }}/experiments/eshm20/"]],b:[7.93,4.75,20.37,23.97],t:"European research groups",u:"{{ site.baseurl }}/about/#institutions",f:[["Groups","GFZ Potsdam, ETH Zurich, University of Bristol, INGV"],["Software","pyCSEP and floatCSEP"]]},
+ {k:"Italy",b:[12.45,19.18,5.54,8.16],st:"Open call",t:"Italy Forecasting Experiment",u:"{{ site.baseurl }}/italy-2024-forecasting-experiment/",d:[["Live results","{{ site.baseurl }}/experiments/italy-td/","preliminary"],["Italy 2010 results","{{ site.baseurl }}/experiments/italy-2010/"]],f:[["Since","Prospective testing began on 1 August 2009"],["Now","A new experiment is open and accepts models"],["Partners","INGV, University of Naples Federico II, GFZ"]]},
+ {k:"China",b:[28.92,15.21,17.57,24.51],t:"China testing region",u:"{{ site.baseurl }}/about/#institutions",f:[["Partners","Institute of Earthquake Forecasting and China Earthquake Networks Center, China Earthquake Administration"],["Reference","Zhang et al. (2024), CSEP2.0 in China"]]},
+ {k:"Japan",b:[43.24,19.85,6.76,15.05],t:"CSEP-Japan",u:"{{ site.baseurl }}/about/#institutions",f:[["Testing centre","Earthquake Research Institute, University of Tokyo"]]},
+ {k:"New Zealand",b:[53.67,74.78,4.25,10.22],t:"New Zealand testing centre",u:"{{ site.baseurl }}/about/#institutions",d:[["Live results","{{ site.baseurl }}/experiments/nz-ti/","preliminary"]],f:[["Testing centre","Earth Sciences New Zealand (formerly GNS Science)"],["Since","New Zealand Earthquake Forecast Testing Centre (Gerstenberger and Rhoades, 2010)"]]}
+];
+const code=`<span class="k">import</span> csep
+<span class="k">from</span> csep.core <span class="k">import</span> poisson_evaluations <span class="k">as</span> poisson
+<span class="k">from</span> csep.utils <span class="k">import</span> datasets, time_utils
+
+<span class="c"># a five-year gridded forecast for California</span>
+start = time_utils.strptime_to_utc_datetime(<span class="s">'2006-11-12 00:00:00.0'</span>)
+end = time_utils.strptime_to_utc_datetime(<span class="s">'2011-11-12 00:00:00.0'</span>)
+forecast = csep.load_gridded_forecast(datasets.helmstetter_mainshock_fname,
+                                      start_date=start, end_date=end)
+
+<span class="c"># the earthquakes that actually happened</span>
+catalog = csep.query_comcat(start, end, min_magnitude=forecast.min_magnitude)
+catalog = catalog.filter_spatial(forecast.region)
+
+<span class="c"># did the forecast expect the right number of events?</span>
+result = poisson.number_test(forecast, catalog)`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=s=>document.querySelector(s);
+$("[data-code]").innerHTML=code;
+
+const qt=$("[data-q]"),tb=[...qt.children];
+function showQ(i){tb.forEach((b,j)=>{b.setAttribute("aria-selected",i==j);b.tabIndex=i==j?0:-1;const p=document.getElementById("qa-"+j);p.classList.toggle("off",i!=j);p.setAttribute("aria-hidden",i!=j)})}
+qt.addEventListener("click",e=>{const b=e.target.closest("button");if(b)showQ(tb.indexOf(b))});
+qt.addEventListener("keydown",e=>{const n=tb.length,c=tb.indexOf(document.activeElement);const j=e.key=="ArrowRight"?(c+1)%n:e.key=="ArrowLeft"?(c+n-1)%n:-1;if(j>=0){showQ(j);tb[j].focus()}});
+
+const mp=$("[data-map]"),rl=$("[data-rl]"),ri=$("[data-ri]");
+mp.insertAdjacentHTML("beforeend",regions.map((r,i)=>`<button class="rbox" data-r="${i}" tabindex="-1" aria-hidden="true" style="left:${r.b[0]}%;top:${r.b[1]}%;width:${r.b[2]}%;height:${r.b[3]}%" aria-label="${esc(r.k)}"><span>${esc(r.k)}</span></button>`).join(""));
+rl.innerHTML=regions.map((r,i)=>`<button data-r="${i}">${esc(r.k)}</button>`).join("");
+function showR(i){const r=regions[i];document.querySelectorAll("[data-r]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r==i));
+ ri.innerHTML=`<span class="src">${esc(r.k)}</span>${r.st?`<span class="st live">${esc(r.st)}</span>`:""}<h3>${esc(r.t)}</h3><dl>${r.f.map(([a,b])=>`<div><dt>${esc(a)}:</dt> <dd>${esc(b)}</dd></div>`).join("")}</dl>${r.d?`<div class="dash">${r.d.map(([l,u,n],j)=>`<a class="btn${j?"":" pri"}" href="${u}">${esc(l)}${n?` <span class="pre">${esc(n)}</span>`:""}</a>`).join("")}</div>`:""}<a class="more" href="${r.u}">About ${esc(r.k)}</a>`}
+$("#regions").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(b)showR(+b.dataset.r)});
+showR(2);
+
+</script>

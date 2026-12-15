@@ -1,0 +1,13 @@
+---
+layout: default
+title: Experiments
+section: experiments
+permalink: /experiments/
+---
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / Experiments</p><h1 class="pt">Experiments</h1>
+<p class="intro">Experiments run with floatCSEP. Each page has an interactive viewer with the forecasts, the earthquakes and the test results.</p>
+{% for g in site.data.groups %}{% assign es = site.data.experiments | where: "g", g %}{% if es.size > 0 %}<h2 class="grp">{{ g }}</h2><div class="grid">
+{% for e in es %}<a class="ex" href="{{ e.url | relative_url }}"><div class="row"><span class="src">{{ e.r }}</span><span class="chip {{ e.c }}">{{ e.st }}</span></div><h3>{{ e.t }}</h3><span class="src">{{ e.s }}</span><p>{{ e.x }}</p><span class="go">{% if e.viewer %}Open the experiment{% else %}Read the call{% endif %}</span></a>
+{% endfor %}</div>{% endif %}{% endfor %}
+</div>

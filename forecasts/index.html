@@ -1,0 +1,25 @@
+---
+layout: default
+title: Forecasts
+section: forecasts
+permalink: /forecasts/
+---
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / Forecasts</p><h1 class="pt">Forecasts</h1>
+<p class="intro">Forecast data produced in CSEP experiments, openly available, and the formats a model needs to take part in an experiment.</p>
+<section class="sec2"><h2>Forecast formats</h2><div class="two">
+<div class="box2"><h3>Grid-based forecasts</h3><p>The expected number of earthquakes (or rate) in each bin of a predefined space–magnitude grid, for a given forecasting period. Each period is a table where every row is a bin, with its coordinates, magnitude range and rate.</p><div class="lk"><a href="https://docs.cseptesting.org/concepts/forecasts.html"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>pyCSEP forecast formats</a></div></div>
+<div class="box2"><h3>Catalogue-based forecasts</h3><p>Many synthetic earthquake catalogues simulated by a model for the forecasting period. They let tests use the full distribution of outcomes, without assuming that earthquakes follow a Poisson distribution.</p><div class="lk"><a href="https://docs.cseptesting.org/concepts/forecasts.html"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>pyCSEP forecast formats</a></div></div>
+</div></section>
+<section class="sec2" id="california"><h2>California next-day forecast database</h2>
+<p class="intro" style="margin-bottom:14px">Within CSEP, {{ site.data.models.size }} models produced daily grid-based forecasts for California from 1 August 2007 to August 2018, more than 50,000 forecasts in total, for earthquakes of magnitude 3.95 (or 4.95 for some models) and above, shallower than 30 km. They include ensemble, non-parametric, ETAS and STEP models. All forecasts use the pyCSEP grid format, on a 0.1° × 0.1° grid with 0.1 magnitude bins, stored per model as an HDF5 file with one folder per year and month.</p>
+<div class="lk" style="margin-bottom:18px"><a href="https://doi.org/10.1038/s41597-025-05766-3">Serafini et al. (2025), Scientific Data</a><a href="https://zenodo.org/records/15076187"><svg class="ico zw" aria-hidden="true"><use href="#i-zenodo"/></svg>Database on Zenodo</a><a href="https://github.com/Serra314/CSEP-Next-day-gridded-forecast-database-for-California-code-and-tutorial"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Code and tutorial</a><a href="https://g-3a9041.a78b8.36fe.data.globus.org/csep/csep1/files/index.html">All downloads</a></div>
+<div class="tblw"><table class="tbl"><thead><tr><th>Model</th><th>Start</th><th>End</th><th>Missing days</th><th>Min. mag.</th><th>Size</th><th></th></tr></thead><tbody>
+{% for m in site.data.models %}<tr><td>{{ m.model_name }}</td><td class="mono">{{ m.starting_date }}</td><td class="mono">{{ m.end_date }}</td><td class="mono">{{ m.missing_days }}</td><td class="mono">{{ m.min_magnitude }}</td><td class="mono">{{ m.file_dimension }}</td><td>{% for l in m.links %}{% if l.type == "internal" %}<a href="{{ l.url | relative_url }}">{{ l.text }}</a>{% else %}<a href="{{ l.url }}">{{ l.text }}</a>{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}</td></tr>
+{% endfor %}</tbody></table></div>
+<p class="note">Model descriptions: <a href="{{ '/etas-models/' | relative_url }}">ETAS and ETASV1.1</a> · <a href="{{ '/step-and-stepjava-models/' | relative_url }}">STEP and STEPJAVA</a> · <a href="{{ '/kjss-oneday-and-fiveyear-california-models/' | relative_url }}">KJSSOneDayCalifornia and KJSSFiveYearCalifornia</a></p></section>
+<section class="sec2"><h2>Submit a forecast</h2><div class="two">
+<div class="box2"><span class="src">Open call</span><h3>Italy Forecasting Experiment</h3><p>Models are submitted as source-code repositories that produce catalogue-based forecasts. The experiment repository has the testing region, input catalogues, a model template and example models in Python and R.</p>
+<div class="lk"><a href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}">Read the call</a><a href="https://git.gfz-potsdam.de/csep/it_experiment/models/template">Model template</a><a href="https://git.gfz-potsdam.de/csep/it_experiment/models/pymock">Python example</a><a href="https://git.gfz-potsdam.de/csep/it_experiment/models/Rmock">R example</a></div></div>
+<div class="box2"><span class="src">Your own experiment</span><h3>Run it with floatCSEP</h3><p>floatCSEP runs a complete experiment from a configuration file: it integrates the models, gets the catalogues, creates and evaluates the forecasts, and writes the reports and the interactive viewer.</p><div class="lk"><a href="https://floatcsep.readthedocs.io"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>floatCSEP docs</a><a href="{{ '/software/' | relative_url }}">Software</a></div></div>
+</div></section></div>

@@ -1,0 +1,54 @@
+- g: U.S. Geological Survey
+  items:
+  - p: Forecasting Earthquakes with Neural and Bayesian Point Processes, 2025-26
+    u: ''
+    s: 'USGS EHP (Award #G25AP00379)'
+  - p: 'Short-Term Earthquake Forecasting in California: Prospective Evaluation of a Decade of CSEP Models, 2024'
+    u: ''
+    s: 'USGS EHP (Award #G24AP00059)'
+  txt: ''
+- g: Statewide California Earthquake Center
+  items:
+  - p: 'Southern California Earthquake Center: Research Program in Earthquake System Science, 2017-2022'
+    u: ''
+    s: 'NSF-EAR (Award #1600087); USGS-EHP (Award #G17AC00047)'
+  - p: 'Collaboratory for the Study of Earthquake Predictability: Research and Development to Support USGS Operational Earthquake Forecasting'
+    u: ''
+    s: 'U.S. Geological Survey (Awards #G11AP20209 and #G14AC00194)'
+  - p: 'Southern California Earthquake Center. Phase 4 (SCEC4): Tracking Earthquake Cascades'
+    u: ''
+    s: 'NSF-EAR (Award #1033462); USGS-EHP (Award #G12AC20038)'
+  - p: 'RAPID: Real-Time Investigations of the Tohoku and Darfield Earthquake Sequences'
+    u: ''
+    s: 'NSF-EAR (Award #1136469)'
+  - p: Collaboratory for the Study of Earthquake Predictability (CSEP)
+    u: ''
+    s: W. M. Keck Foundation (2006)
+  - p: Development of Infrastructure and Procedures for Evaluating Earthquake Forecasts and Predictions
+    u: ''
+    s: 'US DHS (Award #HSHQDC-13-C-00008)'
+  txt: ''
+- g: Europe
+  items:
+  - p: Geo-INQUIRE
+    u: https://www.geo-inquire.eu/
+    s: 'European Commission, HORIZON-INFRA-2021-SERV-01 (Grant #101058518)'
+  - p: Real-time Earthquake Risk Reduction for a Resilient Europe (RISE)
+    u: https://rise-eu.org
+    s: 'European Union''s Horizon 2020 research and innovation programme (Grant #821115)'
+  - p: Strategies and tools for Real Time EArthquake RisK ReducTion (REAKT)
+    u: ''
+    s: 'CORDIS - FP7-ENVIRONMENT (Grant agreement ID: 282862)'
+  - p: Network of Research Infrastructures for European Seismology
+    u: ''
+    s: 'CORDIS - FP6-INFRASTRUCTURES (Grant agreement ID: 26130)'
+  txt: ''
+- g: United Kingdom
+  items:
+  - p: Connecting Two Scientific Communities to Better Assess Earthquake Hazards and Risks
+    u: ''
+    s: UK's Engineering and Physical Sciences Research Council (EPSRC) Impact Accelerator Award.
+  txt: ''
+- g: New Zealand
+  items: []
+  txt: In New Zealand, CSEP has received ongoing support through GNS Science, now Earth Sciences New Zealand.

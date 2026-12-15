@@ -1,0 +1,15 @@
+- q: Can earthquakes be predicted?
+  a: "No method has yet shown that it can reliably predict the date, place and size of a future large earthquake. But earthquakes cluster: one earthquake makes others more likely nearby. This lets scientists estimate probabilities, and CSEP measures how good those estimates are."
+  s: [usgs, icef]
+- q: Forecast or prediction?
+  a: "A prediction says that an earthquake will or will not happen. A forecast gives a probability that earthquakes will happen in a given region and time window. Alarm-based forecasts sit in between: they flag places and times where earthquakes are more likely. CSEP mostly tests probability forecasts."
+  s: [usgs2, icef]
+- q: Why test in advance?
+  a: "When a model is checked against earthquakes that already happened, its authors may have tuned it to them, even without meaning to. In a prospective test the forecast is fixed first and compared with the earthquakes that come later."
+  s: [schor, jordan]
+- q: Who uses forecasts?
+  a: "Agencies in Italy, New Zealand and the United States publish earthquake forecasts that are updated as earthquakes happen, especially after large ones. Experts recommend testing them prospectively, openly and against benchmark models."
+  s: [mizrahi, icef]
+- q: Do the forecasts work?
+  a: "In California, 27 models issued 51,625 next-day forecasts between August 2007 and August 2018, tested against the 597 earthquakes of magnitude 3.95 or larger that followed. About 95% of the models matched the number and the magnitudes of those earthquakes, and about two-thirds matched where they happened."
+  s: [bayona]

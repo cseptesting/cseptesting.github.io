@@ -1,0 +1,1 @@
+{% assign q = site.data.people | where: "n", include.p.author | first %}<span class="au">{% if q %}<img src="{{ q.img | relative_url }}" alt="">{% else %}<img src="{{ '/assets/images/csep_globe.svg' | relative_url }}" alt="" class="glb">{% endif %}{{ include.p.author_label }}</span>

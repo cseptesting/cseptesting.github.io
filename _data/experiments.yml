@@ -1,0 +1,83 @@
+- k: italy-open
+  url: /italy-2024-forecasting-experiment/
+  g: In deployment
+  t: Italy Forecasting Experiment
+  s: Open call for modelers
+  r: Italy
+  st: Open call
+  c: pre
+  x: A new short-term experiment for Italy based on catalogue-based forecasts, following the first round of CSEP-Italy experiments. Models are submitted as source-code repositories.
+- k: eshm20
+  viewer: https://pabloitu.github.io/testing_eshm20/
+  g: In deployment
+  t: ESHM20 testing
+  s: Europe, 2015 to 2021
+  r: Europe
+  st: In deployment
+  c: pre
+  x: Earthquake rate models of the 2020 European Seismic Hazard Model (ESHM20) and of its predecessor ESHM13, tested against the earthquakes recorded in the European testing region from 1 January 2015 to 1 January 2022 (seven years).
+  v: '24 time-independent model branches, magnitude 4.9 and above, European region: the three ESHM13 source models (SEIFA13, FSBG13, ASM13) and 21 ESHM20 branches of the fault-source (FSM20) and area-source (ASM20) models. Tests: Poisson N, S and M consistency tests and T-test comparisons.'
+  url: /experiments/eshm20/
+- k: italy-td
+  g: Completed
+  t: Italy time-dependent
+  s: Pseudo-prospective daily forecasts, 2010-2021
+  r: Italy
+  st: preliminary viewer
+  c: pre
+  x: Daily time-dependent forecasting models for Italy, tested pseudo-prospectively against the INGV catalogue from 1 January 2010 to 28 June 2021, including the 2012 Emilia and 2016 Amatrice-Norcia sequences.
+  v: Seven catalogue-based models (vETAS, flETAS, pETAI, ETES, inlabru, SimplETAS hom and non-hom), magnitude 4 and above, 4197 daily windows, catalogue-based N, S, M and L tests and cumulative information gain.
+  url: /experiments/italy-td/
+  viewer: https://pabloitu.github.io/csep-experiments/italy-td/
+- k: california-td
+  g: Completed
+  t: California next-day
+  s: January to March 2017
+  r: California
+  st: preliminary viewer
+  c: pre
+  x: Next-day forecasts for California, January to March 2017.
+  v: Four next-day models (ETAS_DR, ETASSYN_DR, GSF_ANISO, JANUS_TV), 1 January to 31 March 2017, Poisson N, S and M tests.
+  url: /experiments/california-td/
+  viewer: https://pabloitu.github.io/csep-experiments/california-td/
+- k: nz-ti
+  g: Completed
+  t: New Zealand long-term
+  s: 2011 to 2020
+  r: New Zealand
+  st: preliminary viewer
+  c: pre
+  x: Long-term forecasting models for New Zealand, tested over 2011 to 2020.
+  v: Two time-independent models (PPE, SUP), 2011 to 2020, Poisson N, S, M and CL tests and T-test comparisons.
+  url: /experiments/nz-ti/
+  viewer: https://pabloitu.github.io/csep-experiments/nz-ti/
+- k: italy-2010
+  g: Completed
+  t: Italy 2010
+  s: Ten-year experiment
+  r: Italy
+  st: Completed
+  c: done
+  x: In 2010, researchers agreed on data sources, testing rules and formats for a ten-year forecasting experiment in Italy. Tested with ten years of prospective data, the best models used catalogues spanning more than 100 years and fault information, and model rankings stayed stable over time. No model fully described the spatial clustering of earthquakes.
+  v: All 19 time-independent models, 2010 to 2019, Poisson N, S, M and CL tests and T-test comparisons.
+  ref:
+  - t: Iturrieta et al. (2024), Seismological Research Letters
+    doi: 10.1785/0220230247
+  url: /experiments/italy-2010/
+  viewer: https://pabloitu.github.io/csep-experiments/italy-2010/
+- k: relm
+  g: Completed
+  t: RELM
+  s: California, 2011 to 2020
+  r: California
+  st: Completed
+  c: done
+  x: The RELM experiment compared 17 time-invariant forecasts for California from 2006 to 2010, and the smoothed-seismicity model of Helmstetter et al. performed best. From 2011 to 2020, six original RELM forecasts and 16 hybrid models were tested against 40 earthquakes of magnitude 4.95 or larger; none was significantly more informative than the Helmstetter benchmark.
+  v: Two of the RELM forecasts, HKJ (Helmstetter et al.) and NEOKINEMA, 2011 to 2020, Poisson N, S, M and CL tests and T-test comparisons. The other RELM and hybrid forecasts are not in the viewer yet.
+  ref:
+  - t: Zechar et al. (2013), Bulletin of the Seismological Society of America
+    doi: 10.1785/0120120186
+  - t: Bayona et al. (2022), Geophysical Journal International
+    doi: 10.1093/gji/ggac018
+  url: /experiments/relm/
+  viewer: https://pabloitu.github.io/csep-experiments/relm/

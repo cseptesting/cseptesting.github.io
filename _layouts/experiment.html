@@ -1,0 +1,33 @@
+---
+layout: default
+section: experiments
+---
+{% assign e = site.data.experiments | where: "k", page.key | first %}
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/experiments/' | relative_url }}">Experiments</a> / {{ e.t }}</p>
+<div class="row" style="margin-bottom:6px"><span class="src">{{ e.r }}</span><span class="chip {{ e.c }}">{{ e.st }}</span><span class="src">{{ e.g }}</span></div>
+<h1 class="pt">{{ e.t }}: {{ e.s }}</h1>
+{% if e.viewer %}
+<p class="intro">{{ e.x }}</p>
+{% if e.ref %}<p class="refs">Reference{% if e.ref.size > 1 %}s{% endif %}: {% for r in e.ref %}{{ r.t }}, <a href="https://doi.org/{{ r.doi }}">doi:{{ r.doi }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</p>{% endif %}
+{% if e.v %}<p class="vw"><b>In the viewer:</b> {{ e.v }}</p>{% endif %}
+<div class="vt" data-tabs><a href="#experiment" data-t="experiment" class="on">Overview</a><a href="#forecasts" data-t="forecasts">Forecasts</a><a href="#results" data-t="results">Results</a><a href="#catalogs" data-t="catalogs">Catalogs</a><a class="fs" href="{{ e.viewer }}" target="_blank" rel="noopener" data-full>Open full experiment ↗</a></div>
+<div class="frame"><iframe src="{{ e.viewer }}?embed=1&theme=light#/experiment" title="{{ e.t }} experiment viewer" scrolling="no" data-frame></iframe></div>
+<p class="note">Viewer: <a href="{{ e.viewer }}">{{ e.viewer }}</a></p>
+<script>
+(()=>{const B="{{ e.viewer }}",f=document.querySelector("[data-frame]"),full=document.querySelector("[data-full]"),T=document.querySelector("[data-tabs]");
+const go=t=>{T.querySelectorAll("[data-t]").forEach(a=>a.classList.toggle("on",a.dataset.t==t));f.src=B+"?embed=1&theme=light#/"+t;full.href=B+"#/"+t};
+T.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a){e.preventDefault();history.replaceState(null,"","#"+a.dataset.t);go(a.dataset.t)}});
+const h=location.hash.slice(1);if(["forecasts","results","catalogs"].includes(h))go(h);
+let last=0,ro=null,mo=null,msg=false;
+const fit=v=>{v=Math.ceil(+v);if(!(v>300)||v>20000||Math.abs(v-last)<4)return;last=v;f.style.height=v+"px"};
+const hook=()=>{try{const d=f.contentDocument;if(!d||!d.documentElement)return;const H=()=>{if(msg||!d.body)return;const cs=getComputedStyle(d.body);fit(d.body.getBoundingClientRect().height+parseFloat(cs.marginTop)+parseFloat(cs.marginBottom))};H();
+if(ro)ro.disconnect();if(mo)mo.disconnect();ro=new ResizeObserver(H);ro.observe(d.documentElement);if(d.body)ro.observe(d.body);mo=new MutationObserver(H);mo.observe(d.body||d.documentElement,{childList:true,subtree:true});setTimeout(H,800);setTimeout(H,2500)}catch(err){f.removeAttribute("scrolling")}};
+f.addEventListener("load",()=>{last=0;hook()});
+addEventListener("message",ev=>{const m=ev.data;if(ev.source===f.contentWindow&&m&&m.type==="csep-viewer-height"){msg=true;fit(m.height)}});
+})();
+</script>
+{% else %}
+<div class="art" style="max-width:none">{{ content }}</div>
+{% endif %}
+</div>

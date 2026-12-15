@@ -1,0 +1,76 @@
+- t: A decade of next-day forecasts in California
+  y: 2025–2026
+  x: Evaluation of 27 models and the open database of their forecasts.
+  refs:
+  - t: Bayona et al. (2026), Nature Communications
+    doi: 10.1038/s41467-026-76243-7
+  - t: Serafini et al. (2025), Scientific Data
+    doi: 10.1038/s41597-025-05766-3
+  p:
+  - Toño Bayona
+  - Francesco Serafini
+  - Fabio Silva
+  - Pablo Iturrieta
+  - William H. Savran
+  - Marcus Herrmann
+  - Warner Marzocchi
+  - Philip J. Maechling
+  - Maximilian J. Werner
+- t: pyCSEP and floatCSEP
+  y: 2022–2026
+  x: Open-source software to evaluate forecasts and run reproducible experiments.
+  refs:
+  - t: Iturrieta et al. (2026), JOSS
+    doi: 10.21105/joss.09408
+  - t: Graham et al. (2024), SRL
+    doi: 10.1785/0220240197
+  - t: Savran et al. (2022), SRL
+    doi: 10.1785/0220220033
+  p:
+  - Pablo Iturrieta
+  - William H. Savran
+  - Marcus Herrmann
+  - Toño Bayona
+  - Kenny Graham
+  - Philip J. Maechling
+  - Warner Marzocchi
+  - Danijel Schorlemmer
+  - Francesco Serafini
+  - Fabio Silva
+  - Maximilian J. Werner
+  - Khawaja Muhammad Asim
+  - Emanuele Biondini
+  - David Rhoades
+  - Kirsty Bayliss
+- t: Italy forecasting experiments
+  y: '2024'
+  x: Evaluation of the ten-year Italy experiment and the new experiment open to models.
+  refs:
+  - t: Iturrieta et al. (2024), SRL
+    doi: 10.1785/0220230247
+  p:
+  - Pablo Iturrieta
+  - Toño Bayona
+  - Maximilian J. Werner
+  - Danijel Schorlemmer
+  - Matteo Taroni
+  - Khawaja Muhammad Asim
+  - William H. Savran
+  - Warner Marzocchi
+- t: Regional, global and multi-resolution models
+  y: '2023'
+  x: Regional versus global seismicity models in California, New Zealand and Italy, and the statistical power of spatial tests.
+  refs:
+  - t: Bayona et al. (2023), The Seismic Record
+    doi: 10.1785/0320230006
+  - t: Khawaja et al. (2023), GJI
+    doi: 10.1093/gji/ggad030
+  p:
+  - Toño Bayona
+  - William H. Savran
+  - Pablo Iturrieta
+  - Kenny Graham
+  - Warner Marzocchi
+  - Danijel Schorlemmer
+  - Maximilian J. Werner
+  - Khawaja Muhammad Asim

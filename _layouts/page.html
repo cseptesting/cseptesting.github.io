@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a>{% if page.parent %} / <a href="{{ page.parent.url | relative_url }}">{{ page.parent.title }}</a>{% endif %} / {{ page.title }}</p>
+{% if page.eyebrow %}<span class="src">{{ page.eyebrow }}</span>{% endif %}
+<h1 class="pt">{{ page.title }}</h1>
+{% if page.intro %}<p class="intro">{{ page.intro }}</p>{% endif %}
+<div class="art">{{ content }}</div>
+</div>

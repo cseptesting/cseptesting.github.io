@@ -1,0 +1,14 @@
+---
+layout: default
+title: People
+section: people
+permalink: /people/
+---
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / People</p><h1 class="pt">People</h1>
+<section><h2 class="pg">Current work</h2><div class="wk">{% for w in site.data.work %}<div class="wc"><span class="src">{{ w.y }}</span><h3>{{ w.t }}</h3><p>{{ w.x }}</p><div class="av">{% for n in w.p %}<div>{{ n }}</div>{% endfor %}</div><p class="wr">{% for r in w.refs %}{{ r.t }}, <a href="https://doi.org/{{ r.doi }}">doi:{{ r.doi }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p></div>{% endfor %}</div></section>
+<section><h2 class="pg">Community</h2><div class="ppl">{% assign ps = site.data.people | sort: "sk" %}{% for p in ps %}<div class="pp"><img src="{{ p.img | relative_url }}" alt="" loading="lazy"><b>{{ p.n }}</b><span>{{ p.r }}</span><small>{{ p.i }}</small></div>{% endfor %}</div></section>
+<section class="mem"><h2>In memoriam</h2><p>Remembering colleagues whose work shaped earthquake predictability research and CSEP.</p>
+{% for m in site.data.memoriam %}<div class="mi"><img src="{{ m.img | relative_url }}" alt=""><div><h3>{{ m.n }}<span>{{ m.y }}</span></h3><p>{{ m.t }}</p><div class="lk">{% for l in m.l %}<a href="{{ l.url }}">{{ l.text }}</a>{% endfor %}</div></div></div>{% endfor %}
+<p class="note">See also: Schoenberg et al. (2024), Preface to the Focus Section on Statistical Seismology, devoted to the memory of Yan Kagan, Dave Jackson and Ilya Zaliapin, Seismological Research Letters, <a href="https://doi.org/10.1785/0220240370">doi:10.1785/0220240370</a>.</p></section>
+</div>

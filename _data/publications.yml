@@ -1,0 +1,319 @@
+- y: '2026'
+  t: Bayona, J.A., Serafini, F., Silva, F., Iturrieta, P., Savran, W.H., Herrmann, M., Marzocchi, W., Maechling, P.J. and Werner, M.J. Select earthquake forecasting models demonstrate consistency with prospective decadal observations in California. <em>Nature Communications</em> 17, 9444 (2026)
+  u: https://doi.org/10.1038/s41467-026-76243-7
+- y: '2026'
+  t: 'Iturrieta, P., Savran, W. H. , Herrmann, M., Bayona, J. A. , Gerstenberger, M. C., Graham, K., Maechling, P. J. Marzocchi, W., Mizrahi, L., Schorlemmer, D., Serafini, F., Silva, F., and Werner M. J. (2026). floatCSEP: An application to deploy and conduct reproducible prospective earthquake forecasting experiments. <em>Journal of Open Source Software</em>, 11(118), 9408,'
+  u: https://doi.org/10.21105/joss.09408
+- y: '2026'
+  t: 'Stockman, S., Lawson, D. J., & Werner, M. J. EarthquakeNPP: A benchmark for earthquake forecasting with neural point processes. <em>arXiv preprint</em> arXiv:2410.08226'
+  u: https://arxiv.org/abs/2410.08226
+- y: '2026'
+  t: Serafini, F., Mizrahi, L., Han, M., Bayliss, K., Iturrieta, P., Bayona, J. A., Naylor, M., & Werner, M. J. (2026). Exploring new statistical metrics to evaluate the magnitude distribution of earthquake forecasting models. <em>Geophysical Journal International</em>, 247(3), ggag419
+  u: https://doi.org/10.1093/gji/ggag419
+- y: '2025'
+  t: Serafini, F., Bayona, J. A., Silva, F., Savran, W., Stockman, S., Maechling, P. J., Werner, M. J., (2025) A benchmark database of ten years of prospective next-day earthquake forecasts in California from the Collaboratory for the Study of Earthquake Predictability. <em>Sci Data</em> <strong>12</strong>, 1501 (2025)
+  u: https://doi.org/10.1038/s41597-025-05766-3
+- y: '2025'
+  t: Brehmer, J. R., Kraus, K., Gneiting, T., Herrmann, M., & Marzocchi, W. (2025). Enhancing the Statistical Evaluation of Earthquake Forecasts—An Application to Italy. <em>Seismological Research Letters</em>, 96(3), 1966-1988
+  u: https://doi.org/10.1785/0220240209
+- y: '2025'
+  t: Ward, J., Werner, M., Savran, W., & Schoenberg, F. (2025). Evaluation of ETAS and STEP Forecasting Models for California Seismicity Using Point Process Residuals. <em>Environmetrics</em>, 36(4), e70014
+  u: https://doi.org/10.1002/env.70014
+- y: '2025'
+  t: Yu, H., Zhang, J., Liu, Y., Zhang, Y., Chen, C. H., Yan, R., Li, G., Li, Z., Ma, Y., Yuan, Z., Yang, W., Jia, D., & Zhao, B. (2025). China’s efforts on the CSEP and a retrospective case. <em>Geomatics, Natural Hazards and Risk</em>, 16(1), 2465641
+  u: https://doi.org/10.1080/19475705.2025.2465641
+- y: '2025'
+  t: Biondini, E., D'Orazio, F., Lolli, B., & Gasperini, P. (2025). Pseudo-prospective earthquake forecasting experiment in Italy based on temporal variation of the b-value of the Gutenberg–Richter law. <em>Geophysical Journal International</em>, 240(3), 1755-1772
+  u: https://doi.org/10.1093/gji/ggaf005
+- y: '2025'
+  t: 'Marzocchi, W., Meletti, C., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., & Visini, F. (2025). Guidelines for the Scientific Evaluation of an NSHM: The Legacy of the MPS19 Italian Model. <em>Bulletin of the Seismological Society of America</em>, 115(6), 2826-2844'
+  u: https://doi.org/10.1785/0120240248
+- y: '2024'
+  t: 'Graham, K. M. , Bayona, J. A., Khawaja, A. M.,  Iturrieta, P., Serafini, F., Biondini, E., Rhoades, D. A., Savran, W. H.,  Maechling, P. J.,  Gerstenberger, M. C.,  Silva, F.,  Werner, M. J.; New Features in the pyCSEP Toolkit for Earthquake Forecast Development and Evaluation. <em>Seismological Research Letters</em> 2024; 95 (6): 3449–3463'
+  u: https://doi.org/10.1785/0220240197
+- y: '2024'
+  t: 'Mizrahi, L., Dallo, I., van der Elst, N., Christophersen, A., Spassiani, I., Werner, M. J., Iturrieta, P., Bayona, J.A., Iervolino, I., ... , & Wiemer, S. (2024). Developing, Testing, and Communicating Earthquake Forecasts: Current Practices and Future Directions. <em>Reviews of Geophysics</em>, 62, e2023RG000823'
+  u: https://doi.org/10.1029/2023RG000823
+- y: '2024'
+  t: Iturrieta, P., Bayona, J. A., Werner, M. J., Schorlemmer, D., Taroni, M., Falcone, G., Cotton, F., Khawaja, A., Savran, W. H., & Marzocchi, W. (2024). Evaluation of a Decade‐Long Prospective Earthquake Forecasting Experiment in Italy.<em>Seismological Research Letters</em>
+  u: https://doi.org/10.1785/0220230247
+- y: '2024'
+  t: 'Zhang, S., Zhang, Y., Werner, M. J., Graham, K., Rhoades, D. A., & Bayona, J. A. (2024). The Collaboratory for the Study of Earthquake Predictability in China: Experiment Design and Preliminary Results of CSEP2.0. <em>Acta Geologica Sinica - English Edition</em>, 98(S1), 94-97'
+  u: https://doi.org/10.1111/1755-6724.15250
+- y: '2024'
+  t: Schoenberg, F., & Schorlemmer, D. (2024). Critical Questions About CSEP, in the Spirit of Dave, Yan, and Ilya. <em>Seismological Research Letters</em>, 95(6), 3617-3625
+  u: https://doi.org/10.1785/0220240213
+- y: '2024'
+  t: Brehmer, J. R., Gneiting, T., Herrmann, M., Marzocchi, W., Schlather, M., & Strokorb, K. (2024). Comparative evaluation of point process forecasts. <em>Annals of the Institute of Statistical Mathematics</em>, 76(1), 47-71
+  u: https://doi.org/10.1007/s10463-023-00875-5
+- y: '2024'
+  t: Gerstenberger, M. C., Christophersen, A., & Rhoades, D. A. (2024). A Review of 15 Years of Public Earthquake Forecasting in Aotearoa New Zealand. <em>Seismological Research Letters</em>, 95(6), 3416-3432
+  u: https://doi.org/10.1785/0220240207
+- y: '2024'
+  t: 'Tian, W., Zhang, Y., Feng, M., Ju, C., & Zhang, S. (2024). CSEP‐CN: Parameter Optimization of Pattern Informatics Method. <em>Acta Geologica Sinica - English Edition</em>, 98(S1), 67-69'
+  u: https://doi.org/10.1111/1755-6724.15241
+- y: '2023'
+  t: 'Bayona, J. A., Savran, W. H., Iturrieta, P., Gerstenberger, M. C., Graham, K. G., Marzocchi, W., Schorlemmer, D., & Werner, M. J. (2023). Are Regionally Calibrated Seismicity Models More Informative than Global Models? Insights from California, New Zealand, and Italy. <em>The Seismic Record</em>, 3 (2): 86–95'
+  u: https://doi.org/10.1785/0320230006
+- y: '2023'
+  t: Khawaja, A. M., Hainzl, S., Schorlemmer, D., Iturrieta, P., Bayona, J. A., Savran, W. H., Werner, M. J. & Marzocchi, W. (2023). Statistical power of spatial earthquake forecast tests. <em>Geophysical Journal International</em>, 233(3), 2053-2066
+  u: https://doi.org/10.1093/gji/ggad030
+- y: '2023'
+  t: Herrmann, M. and Marzocchi, W. (2023). Maximizing the forecasting skill of an ensemble model. <em>Geophysical Journal International, 234</em>(1), 73–87
+  u: https://doi.org/10.1093/gji/ggad020
+- y: '2023'
+  t: Khawaja, A. M., Maleki Asayesh, B., Hainzl, S., & Schorlemmer, D. (2023). Towards improving the spatial testability  of aftershock forecast models. <em>Natural Hazards and Earth System Sciences</em>, 23(7), 2683-2696
+  u: https://doi.org/10.5194/nhess-23-2683-2023
+- y: '2023'
+  t: 'Spassiani, I., Falcone, G., Murru, M., & Marzocchi, W. (2023). Operational Earthquake Forecasting in Italy: validation after 10 yr of operativity. <em>Geophysical Journal International</em>, 234(3), 2501-2518'
+  u: https://doi.org/10.1093/gji/ggad256
+- y: '2022'
+  t: 'Khawaja, M. Asim, Schorlemmer, D., Hainzl, S., Iturrieta, P., Savran, W. H., Bayona, J. A., & Werner, M. J. (2022). Multi‐Resolution Grids in Earthquake Forecasting: The Quadtree Approach. <em>Bulletin of the Seismological Society of America</em>, 113(1), 333-347'
+  u: https://doi.org/10.1785/0120220028
+- y: '2022'
+  t: Bayona, J. A., Savran, W. H., Rhoades, D. A., & Werner, M. J. (2022). Prospective evaluation of multiplicative hybrid earthquake forecasting models in California. <em>Geophysical Journal International</em>, 229(3), 1736-1753
+  u: https://doi.org/10.1093/gji/ggac018
+- y: '2022'
+  t: 'Husker, A., Werner, M. J., Bayona, J. A., Santoyo, M. & Corona‐Fernandez, R. D., (2022). A Test of the Earthquake Gap Hypothesis in Mexico: The Case of the Guerrero Gap. <em>Bulletin of the Seismological Society of America</em>, 113(1), 468-479'
+  u: https://doi.org/10.1785/0120220094
+- y: '2022'
+  t: 'Mancini, S., Segou, M., Werner, M. J., Parsons, T., Beroza, G., & Chiaraluce, L. (2022). On the Use of High-Resolution and Deep-Learning Seismic Catalogs for Short-Term Earthquake Forecasts: Potential Benefits and Current Limitations. <em>Journal of Geophysical Research: Solid Earth</em>, 127, e2022JB025202'
+  u: https://doi.org/10.1029/2022JB025202
+- y: '2022'
+  t: 'Savran, W. H., Bayona, J. A., Iturrieta, P., Asim, K. M., Bao, H., Bayliss, K., Herrmann, M., Schorlemmer, D., Maechling, P. J. & Werner, M. J. (2022). pyCSEP: A python toolkit for earthquake forecast developers. <em>Seismological Research Letters</em>, 93(5), 2858-2870'
+  u: https://doi.org/10.1785/0220220033
+- y: '2022'
+  t: 'Savran, W. H., Werner, M. J., Schorlemmer, D., & Maechling, P. J. (2022). pyCSEP: A Python Toolkit For Earthquake Forecast Developers, <em>Journal of Open Source Software</em>, 7(69), 3658'
+  u: https://doi.org/10.21105/joss.03658
+- y: '2022'
+  t: 'Serafini, F., Naylor, M., Lindgren, F., Werner, M. J., & Main, I. G. (2022). Ranking earthquake forecasts using proper scoring rules: binary events in a low probability environment. <em>Geophysical Journal International</em>, 230(2), 1419-1440'
+  u: https://doi.org/10.1093/gji/ggac124
+- y: '2022'
+  t: Bayliss, K., Naylor, M., Kamranzad, F., & Main, I. (2022). Pseudo-prospective testing of 5-year earthquake forecasts for California using inlabru. <em>Natural Hazards and Earth System Sciences</em>, 22(10), 3231-3246
+  u: https://doi.org/10.5194/nhess-22-3231-2022
+- y: '2021'
+  t: Mancini, S., M. J. Werner, M. Segou, & B. Baptie (2021). Probabilistic Forecasting of Hydraulic Fracturing‐Induced Seismicity Using an Injection‐Rate Driven ETAS Model. <em>Seismological Research Letters</em>, 92, 3471-3481
+  u: https://doi.org/10.1785/0220200454
+- y: '2020'
+  t: Bayona, J. A., Savran, W., Strader, A., Hainzl, S., Cotton, F. & Schorlemmer, D. (2020). Two global ensemble seismicity models obtained from the combination of interseismic strain measurements and earthquake-catalogue information. <em>Geophysical Journal International</em>, 224, 1945-1955
+  u: https://doi.org/10.1093/gji/ggaa554
+- y: '2020'
+  t: Savran, W. H., Werner, M. J., Marzocchi, W., Rhoades, D. A., Jackson, D. D., Milner, K., Field, E., & Michael, A. (2020). Pseudoprospective Evaluation of UCERF3-ETAS Forecasts during the 2019 Ridgecrest Sequence. <em>Bulletin of the Seismological Society of America</em>, 110(4), 1799-1817
+  u: https://doi.org/10.1785/0120200026
+- y: '2020'
+  t: Mancini, S., Segou, M., Werner, M. J., & Parsons, T. (2020). The Predictive Skills of Elastic Coulomb Rate-and-State Aftershock Forecasts during the 2019 Ridgecrest, California, Earthquake Sequence. <em>Bulletin of the Seismological Society of America</em>, 110(4), 1736-1751
+  u: https://doi.org/10.1785/0120200028
+- y: '2020'
+  t: 'Bayliss, K., Naylor, M., Illian, J., & Main, I. G. (2020). Data‐Driven Optimization of Seismicity Models Using Diverse Data Sets: Generation, Evaluation, and Ranking Using Inlabru. <em>Journal of Geophysical Research: Solid Earth</em>, 125(11), e2020JB020226'
+  u: https://doi.org/10.1029/2020JB020226
+- y: '2019'
+  t: 'Mancini, S., Segou, M., Werner, M. J., & Cattania, C. (2019). Improving physics‐based aftershock forecasts during the 2016–2017 Central Italy Earthquake Cascade. <em>Journal of Geophysical Research: Solid Earth</em>, 124 (8), 8626-8643'
+  u: https://doi.org/10.1029/2019JB017874
+- y: '2018'
+  t: 'Michael, A. J. & Werner, M. J. (2018). Preface to the focus section on the Collaboratory for the Study of Earthquake Predictability (CSEP): New results and future directions. <em>Seismological Research Letters</em> 89(4), 1226-1228'
+  u: https://doi.org/10.1785/0220180161
+- y: '2018'
+  t: Rhoades, D. A., Christophersen, A., Gerstenberger, M. C., Liukis, M., Silva, F., Marzocchi, W., Werner, M. J., & Jordan, T. H. (2018). Highlights from the first ten years of the New Zealand earthquake forecast testing center. <em>Seismological Research Letters</em>, 89(4), 1229-1237
+  u: https://doi.org/10.1785/0220180032
+- y: '2018'
+  t: Cattania, C., Werner, M.J., Marzocchi, W., Hainzl, S., Rhoades, D., Gerstenberger, M., Liukis, M., Savran, W., Christophersen, A., & Helmstetter A., et al. (2018). The forecasting skill of physics-based seismicity models during the 2010-2012 Canterbury, New Zealand, earthquake sequence. Seismological Research Letters, 89(4), 1238-1250
+  u: https://doi.org/10.1785/0220180033
+- y: '2018'
+  t: 'Schorlemmer, D., Werner, M. J., Marzocchi, W., Jordan, T. H., Ogata, Y., Jackson, D. D., Mak, S., Rhoades, D. A., Gerstenberger, M. C., Hirata, N., Liukis, M., Maechling, P. J., Strader, A., Taroni, M., Wiemer, S., Zechar, J. D., & Zhuang, J. (2018). The Collaboratory for the Study of Earthquake Predictability: Achievements and Priorities. <em>Seismological Research Letters</em>, 89(4), 1305-1313'
+  u: https://doi.org/10.1785/0220180053
+- y: '2018'
+  t: Taroni, M., Marzocchi, W., Schorlemmer, D., Werner, M. J., Wiemer, S., Zechar, J. D., Heiniger, L., & Euchner, F. (2018). Prospective CSEP Evaluation of 1‐Day, 3‐Month, and 5‐Yr Earthquake Forecasts for Italy. <em>Seismological Research Letters</em>, 89(4), 1251-1261
+  u: https://doi.org/10.1785/0220180031
+- y: '2018'
+  t: 'Strader, A., Werner, M., Bayona, J., Maechling, P., Silva, F., Liukis, M., & Schorlemmer, D. (2018). Prospective Evaluation of Global Earthquake Forecast Models: 2 Yrs of Observations Provide Preliminary Support for Merging Smoothed Seismicity with Geodetic Strain Rates. <em>Seismological Research Letters</em>, 89(4), 1262-1271'
+  u: https://doi.org/10.1785/0220180051
+- y: '2018'
+  t: Marzocchi, W., & Jordan, T. H. (2018). Experimental concepts for testing probabilistic earthquake forecasting and seismic hazard models. <em>Geophysical Journal International</em>, 215(2), 780-798
+  u: https://doi.org/10.1093/gji/ggy276
+- y: '2018'
+  t: Jackson, D. D. (2018). Testing the Classic 1988 Forecast. <em>Seismological Research Letters</em>, 89(4), 1288-1297
+  u: https://doi.org/10.1785/0220180039
+- y: '2017'
+  t: Rhoades, D. A., & Christophersen, A. (2017). Magnitude Conversion of Earthquake Rate Forecasts. <em>Bulletin of the Seismological Society of America</em>, 107(6), 3037-3043
+  u: https://doi.org/10.1785/0120170225
+- y: '2017'
+  t: Taroni, M., Marzocchi, W., & Roselli, P. (2017). Assessing ‘alarm-based CN’ earthquake predictions in Italy. <em>Annals of Geophysics</em>, 59(6), S0648
+  u: https://doi.org/10.4401/ag-6889
+- y: '2016'
+  t: Kagan, Y. Y., & Jackson, D. D. (2016). Earthquake rate and magnitude distributions of great earthquakes for use in global forecasts. <em>Geophysical Journal International</em>, 206(1), 630-643
+  u: https://doi.org/10.1093/gji/ggw161
+- y: '2014'
+  t: Shebalin, P. N., Narteau, C., Zechar, J. D., & Holschneider, M. (2014). Combining earthquake forecasts using differential probability gains. <em>Earth, Planets and Space</em>, 66(1), 37
+  u: https://doi.org/10.1186/1880-5981-66-37
+- y: '2014'
+  t: Schneider, M., Clements, R., Rhoades, D., & Schorlemmer, D. (2014). Likelihood- and residual-based evaluation of medium-term earthquake forecast models for California. <em>Geophysical Journal International</em>, 198(3), 1307-1318
+  u: https://doi.org/10.1093/gji/ggu178
+- y: '2014'
+  t: Zechar, J. D., & Zhuang, J. (2014). A parimutuel gambling perspective to compare probabilistic seismicity forecasts. <em>Geophysical Journal International</em>, 199(1), 60-68
+  u: https://doi.org/10.1093/gji/ggu137
+- y: '2014'
+  t: 'Rhoades, D. A., Gerstenberger, M. C., Christophersen, A., Zechar, J. D., Schorlemmer, D., Werner, M. J., & Jordan, T. H. (2014). Regional Earthquake Likelihood Models II: Information Gains of Multiplicative Hybrids. <em>Bulletin of the Seismological Society of America</em>, 104(6), 3072-3083'
+  u: https://doi.org/10.1785/0120140035
+- y: '2014'
+  t: Taroni, M., Zechar, J., & Marzocchi, W. (2014). Assessing annual global M6+ seismicity forecasts. <em>Geophysical Journal International</em>, 196(1), 422-431
+  u: https://doi.org/10.1093/gji/ggt369
+- y: '2013'
+  t: 'Zechar, J. D., Schorlemmer, D., Werner, M. J., Gerstenberger, M. C., Rhoades, D. A., & Jordan, T. H. (2013). Regional Earthquake Likelihood Models I: First-Order Results. <em>Bulletin of the Seismological Society of America</em>, 103(2A), 787-798'
+  u: https://doi.org/10.1785/0120120186
+- y: '2013'
+  t: Mignan, A., Jiang, C., Zechar, J. D., Wiemer, S., Wu, Z., & Huang, Z. (2013). Completeness of the Mainland China Earthquake Catalog and Implications for the Setup of the China Earthquake Forecast Testing Center. <em>Bulletin of the Seismological Society of America</em>, 103(2A), 845-859
+  u: https://doi.org/10.1785/0120120052
+- y: '2012'
+  t: Tsuruoka, H., Hirata, N., Schorlemmer, D., Euchner, F., Nanjo, K. Z., & Jordan, T. H. (2012). CSEP Testing Center and the first results of the earthquake forecast testing experiment in Japan. <em>Earth, Planets and Space</em>, 64(8), 661-671
+  u: https://doi.org/10.5047/eps.2012.06.007
+- y: '2012'
+  t: Marzocchi, W., Zechar, J. D., & Jordan, T. H. (2012). Bayesian Forecast Evaluation and Ensemble Earthquake Forecasting. <em>Bulletin of the Seismological Society of America</em>, 102(6), 2574-2584
+  u: https://doi.org/10.1785/0120110327
+- y: '2012'
+  t: 'Sachs, M., Turcotte, D. L., Holliday, J. R., & Rundle, J. (2012). Forecasting Earthquakes: The RELM Test. <em>Computing in Science &amp;amp; Engineering</em>, 14(5), 43-48'
+  u: https://doi.org/10.1109/MCSE.2012.87
+- y: '2012'
+  t: Sachs, M. K., Lee, Y. T., Turcotte, D. L., Holliday, J. R., & Rundle, J. B. (2012). Evaluating the RELM Test Results. <em>International Journal of Geophysics</em>, 2012, 1-8
+  u: https://doi.org/10.1155/2012/543482
+- y: '2012'
+  t: Sachs, M. K., Lee, Y. T., Turcotte, D., Holliday, J. R., & Rundle, J. B. (2012). Implications of the Regional Earthquake Likelihood Models test of earthquake forecasts in California. <em>Research in Geophysics</em>, 2(2), 10
+  u: https://doi.org/10.4081/rg.2012.e10
+- y: '2011'
+  t: Nanjo, K. Z., Tsuruoka, H., Hirata, N., & Jordan, T. H. (2011). Overview of the first earthquake forecast testing experiment in Japan. <em>Earth, Planets and Space</em>, 63(3), 159-169
+  u: https://doi.org/10.5047/eps.2010.10.003
+- y: '2011'
+  t: Jordan, T. H., Chen, Y. T., Gasparini, P., Madariaga, R., Main, I., Marzocchi, W., Papadopoulos, G., Sobolev, G., Yamaoka, K., & Zschau, J. (2011). OPERATIONAL EARTHQUAKE FORECASTING. State of Knowledge and Guidelines for Utilization. <em>Annals of Geophysics</em>, 54(4), 2
+  u: https://doi.org/10.4401/ag-5350
+- y: '2011'
+  t: Lee, Y. T., Turcotte, D. L., Holliday, J. R., Sachs, M. K., Rundle, J. B., Chen, C. C., & Tiampo, K. F. (2011). Results of the Regional Earthquake Likelihood Models (RELM) test of earthquake forecasts in California. <em>Proceedings of the National Academy of Sciences</em>, 108(40), 16533-16538
+  u: https://doi.org/10.1073/pnas.1113481108
+- y: '2011'
+  t: Werner, M. J., Helmstetter, A., Jackson, D. D., & Kagan, Y. Y. (2011). High-Resolution Long-Term and Short-Term Earthquake Forecasts for California. <em>Bulletin of the Seismological Society of America</em>, 101(4), 1630-1648
+  u: https://doi.org/10.1785/0120090340
+- y: '2011'
+  t: Clements, R. A., Schoenberg, F. P., & Schorlemmer, D. (2011). Residual analysis methods for space–time point processes with applications to earthquake forecast models in California. <em>The Annals of Applied Statistics</em>, 5(4), 2549-2571
+  u: https://doi.org/10.1214/11-AOAS487
+- y: '2011'
+  t: 'Special issue: first earthquake forecast testing experiment in Japan (CSEP-Japan). <em>Earth, Planets and Space</em>, 63(3), with two related papers in 64(8)'
+  u: ''
+  items:
+  - t: Hirata (2011). Preface. <em>Earth, Planets and Space</em>, 63(3), 157-157
+    u: https://doi.org/10.5047/eps.2011.02.011
+  - t: Toda, S., & Enescu, B. (2011). Rate/state Coulomb stress transfer model for the CSEP Japan seismicity forecast. <em>Earth, Planets and Space</em>, 63(3), 171-185
+    u: https://doi.org/10.5047/eps.2011.01.004
+  - t: Lombardi, A. M., & Marzocchi, W. (2011). The double branching model for earthquake forecast applied to the Japanese seismicity. <em>Earth, Planets and Space</em>, 63(3), 187-195
+    u: https://doi.org/10.5047/eps.2011.02.001
+  - t: Rhoades, D. A. (2011). Application of a long-range forecasting model to earthquakes in the Japan mainland testing region. <em>Earth, Planets and Space</em>, 63(3), 197-206
+    u: https://doi.org/10.5047/eps.2010.08.002
+  - t: Zhuang, J. (2011). Next-day earthquake forecasts for the Japan region generated by the ETAS model. <em>Earth, Planets and Space</em>, 63(3), 207-216
+    u: https://doi.org/10.5047/eps.2010.12.010
+  - t: Ogata, Y. (2011). Significant improvements of the space-time ETAS model for forecasting of accurate baseline seismicity. <em>Earth, Planets and Space</em>, 63(3), 217-229
+    u: https://doi.org/10.5047/eps.2010.09.001
+  - t: Smyth, C., & Mori, J. (2011). Statistical models for temporal variations of seismicity parameters to forecast seismicity rates in Japan. <em>Earth, Planets and Space</em>, 63(3), 231-238
+    u: https://doi.org/10.5047/eps.2010.10.001
+  - t: Hirose, F., & Maeda, K. (2011). Earthquake forecast models for inland Japan based on the G-R law and the modified G-R law. <em>Earth, Planets and Space</em>, 63(3), 239-260
+    u: https://doi.org/10.5047/eps.2010.10.002
+  - t: Nanjo, K. Z. (2011). Earthquake forecasts for the CSEP Japan experiment based on the RI algorithm. <em>Earth, Planets and Space</em>, 63(3), 261-274
+    u: https://doi.org/10.5047/eps.2011.01.001
+  - t: Imoto, M., Rhoades, D. A., Fujiwara, H., & Yamamoto, N. (2011). Conventional N-, L-, and R-tests of earthquake forecasting models without simulated catalogs. <em>Earth, Planets and Space</em>, 63(3), 275-287
+    u: https://doi.org/10.5047/eps.2010.08.007
+  - t: Imoto, M. (2011). Performance of a seismicity model for earthquakes in Japan (M ≥ 5.0) based on P-wave velocity anomalies. <em>Earth, Planets and Space</em>, 63(3), 289-299
+    u: https://doi.org/10.5047/eps.2010.06.005
+  - t: Ishibe, T., Shimazaki, K., Tsuruoka, H., Yamanaka, Y., & Satake, K. (2011). Correlation between Coulomb stress changes imparted by large historical strike-slip earthquakes and current seismicity in Japan. <em>Earth, Planets and Space</em>, 63(3), 301-314
+    u: https://doi.org/10.5047/eps.2011.01.008
+  - t: Triyoso, W., & Shimazaki, K. (2012). Testing various seismic potential models for hazard estimation against a historical earthquake catalog in Japan. <em>Earth, Planets and Space</em>, 64(8), 673-681
+    u: https://doi.org/10.5047/eps.2011.02.003
+  - t: Okada, M., Uchida, N., & Aoki, S. (2012). Statistical forecasts and tests for small interplate repeating earthquakes along the Japan Trench. <em>Earth, Planets and Space</em>, 64(8), 703-715
+    u: https://doi.org/10.5047/eps.2011.02.008
+- y: '2011'
+  t: Rhoades, D. A., Schorlemmer, D., Gerstenberger, M. C., Christophersen, A., Zechar, J. D., & Imoto, M. (2011). Efficient testing of earthquake forecasting models. <em>Acta Geophysica</em>, 59(4), 728-747
+  u: https://doi.org/10.2478/s11600-011-0013-5
+- y: '2010'
+  t: the RELM Working Group, Schorlemmer, D., Zechar, J. D., Werner, M. J., Field, E. H., Jackson, D. D., & Jordan, T. H. (2010). First Results of the Regional Earthquake Likelihood Models Experiment. <em>Pure and Applied Geophysics</em>, 167(8-9), 859-876
+  u: https://doi.org/10.1007/s00024-010-0081-5
+- y: '2010'
+  t: Gerstenberger, M. C., & Rhoades, D. A. (2010). New Zealand Earthquake Forecast Testing Centre. <em>Pure and Applied Geophysics</em>, 167(8-9), 877-892
+  u: https://doi.org/10.1007/s00024-010-0082-4
+- y: '2010'
+  t: Lombardi, A. M., & Marzocchi, W. (2010). The Assumption of Poisson Seismic-Rate Variability in CSEP/RELM Experiments. <em>Bulletin of the Seismological Society of America</em>, 100(5A), 2293-2300
+  u: https://doi.org/10.1785/0120100012
+- y: '2010'
+  t: Zechar, J. D., Gerstenberger, M. C., & Rhoades, D. A. (2010). Likelihood-Based Tests for Evaluating Space-Rate-Magnitude Earthquake Forecasts. <em>Bulletin of the Seismological Society of America</em>, 100(3), 1184-1195
+  u: https://doi.org/10.1785/0120090192
+- y: '2010'
+  t: 'Zechar, J. D., Schorlemmer, D., Liukis, M., Yu, J., Euchner, F., Maechling, P. J., & Jordan, T. H. (2010). The Collaboratory for the Study of Earthquake Predictability perspective on computational earthquake science. <em>Concurrency and Computation: Practice and Experience</em>, 22(12), 1836-1847'
+  u: https://doi.org/10.1002/cpe.1519
+- y: '2010'
+  t: 'Special issue: CSEP-Italy earthquake forecasting experiment. <em>Annals of Geophysics</em>, 53(3)'
+  u: ''
+  items:
+  - t: Marzocchi, W., Schorlemmer, D., & Wiemer, S. (2010). Preface. <em>Annals of Geophysics</em>, 53(3), III-VIII
+    u: https://doi.org/10.4401/ag-4851
+  - t: Schorlemmer, D., Christophersen, A., Rovida, A., Mele, F., Stucchi, M., & Marzocchi, W. (2010). Setting up an earthquake forecast experiment in Italy. <em>Annals of Geophysics</em>, 53(3), 1-9
+    u: https://doi.org/10.4401/ag-4844
+  - t: Werner, M. J., Zechar, J. D., Marzocchi, W., Wiemer, S., & Working Group, C. I. (2010). Retrospective evaluation of the five-year and ten-year CSEP-Italy earthquake forecasts. <em>Annals of Geophysics</em>, 53(3), 11-30
+    u: https://doi.org/10.4401/ag-4840
+  - t: Lombardi, A. M., & Marzocchi, W. (2010). A double-branching model applied to long-term forecasting of Italian seismicity (ML≥5.0) within the CSEP project. <em>Annals of Geophysics</em>, 53(3), 31-39
+    u: https://doi.org/10.4401/ag-4762
+  - t: 'Falcone, G., Console, R., & Murru, M. (2010). Short-term and long-term earthquake occurrence models for Italy: ETES, ERS and LTST. <em>Annals of Geophysics</em>, 53(3), 41-50'
+    u: https://doi.org/10.4401/ag-4760
+  - t: 'Akinci, A. (2010). HAZGRIDX: earthquake forecasting model for ML≥ 5.0 earthquakes in Italy based on spatially smoothed seismicity. <em>Annals of Geophysics</em>, 53(3), 51-61'
+    u: https://doi.org/10.4401/ag-4811
+  - t: Gulia, L., Wiemer, S., & Schorlemmer, D. (2010). Asperity-based earthquake likelihood models for Italy. <em>Annals of Geophysics</em>, 53(3), 63-75
+    u: https://doi.org/10.4401/ag-4843
+  - t: Faenza, L., & Marzocchi, W. (2010). The Proportional Hazard Model as applied to the CSEP forcasting area in Italy. <em>Annals of Geophysics</em>, 53(3), 77-84
+    u: https://doi.org/10.4401/ag-4759
+  - t: 'Pace, B., Peruzza, L., & Visini, F. (2010). LASSCI2009.2: layered earthquake rupture forecast model for central Italy, submitted to the CSEP project. <em>Annals of Geophysics</em>, 53(3), 85-97'
+    u: https://doi.org/10.4401/ag-4847
+  - t: Zechar, J. D., & Jordan, T. H. (2010). Simple smoothed seismicity earthquake forecasts for Italy. <em>Annals of Geophysics</em>, 53(3), 99-105
+    u: https://doi.org/10.4401/ag-4845
+  - t: Werner, M. J., Helmstetter, A., Jackson, D. D., Kagan, Y. Y., & Wiemer, S. (2010). Adaptively smoothed seismicity earthquake forecasts for Italy. <em>Annals of Geophysics</em>, 53(3), 107-116
+    u: https://doi.org/10.4401/ag-4839
+  - t: Nanjo, K. Z. (2010). Earthquake forecast models for Italy based on the RI algorithm. <em>Annals of Geophysics</em>, 53(3), 117-127
+    u: https://doi.org/10.4401/ag-4810
+  - t: 'Chung-Han Chan, Mathilde B., Dietrich Stromeyer, Gottfried Grünthal, Oliver Heidbach, Amir Hakimhashemi, & Flaminia Catalli (2010). Forecasting Italian seismicity through a spatio-temporal physical model: importance of considering time-dependency and reliability of the forecast. <em>Annals of Geophysics</em>, 53(3)'
+    u: https://doi.org/10.4401/ag-4761
+  - t: 'Woessner, J., Christophersen, A., Zechar, J. D., & Monelli, D. (2010). Building self-consistent, short-term earthquake probability (STEP) models: improved strategies and calibration procedures. <em>Annals of Geophysics</em>, 53(3), 141-154'
+    u: https://doi.org/10.4401/ag-4812
+  - t: Lombardi, A. M., & Marzocchi, W. (2010). The ETAS model for daily forecasting of Italian seismicity in the CSEP experiment. <em>Annals of Geophysics</em>, 53(3), 155-164
+    u: https://doi.org/10.4401/ag-4848
+- y: '2010'
+  t: Zechar, J. D., & Jordan, T. H. (2010). The Area Skill Score Statistic for Evaluating Earthquake Predictability Experiments. <em>Pure and Applied Geophysics</em>, 167(8-9), 893-906
+  u: https://doi.org/10.1007/s00024-010-0086-0
+- y: '2008'
+  t: Zechar, J. D., & Jordan, T. H. (2008). Testing alarm-based earthquake predictions. <em>Geophysical Journal International</em>, 172(2), 715-724
+  u: https://doi.org/10.1111/j.1365-246X.2007.03676.x
+- y: '2007'
+  t: 'Special issue: Regional Earthquake Likelihood Models (RELM). <em>Seismological Research Letters</em>, 78(1)'
+  u: ''
+  items:
+  - t: Field, E. H. (2007). Overview of the Working Group for the Development of Regional Earthquake Likelihood Models (RELM). <em>Seismological  Research Letters</em>, 78(1), 7-16
+    u: https://doi.org/10.1785/gssrl.78.1.7
+  - t: Schorlemmer, D., Gerstenberger, M. C., Wiemer, S., Jackson, D. D., & Rhoades, D. A. (2007). Earthquake Likelihood Model Testing. <em>Seismological  Research Letters</em>, 78(1), 17-29
+    u: https://doi.org/10.1785/gssrl.78.1.17
+  - t: Schorlemmer, D., & Gerstenberger, M. C. (2007). RELM Testing Center. <em>Seismological  Research Letters</em>, 78(1), 30-36
+    u: https://doi.org/10.1785/gssrl.78.1.30
+  - t: 'Bird, P., & Liu, Z. (2007). Seismic Hazard Inferred from Tectonics: California. <em>Seismological  Research Letters</em>, 78(1), 37-48'
+    u: https://doi.org/10.1785/gssrl.78.1.37
+  - t: 'Console, R., Murru, M., Catalli, F., & Falcone, G. (2007). Real Time Forecasts through an Earthquake Clustering Model Constrained by the Rate-and-State Constitutive Law: Comparison with a Purely Stochastic ETAS Model. <em>Seismological  Research Letters</em>, 78(1), 49-56'
+    u: https://doi.org/10.1785/gssrl.78.1.49
+  - t: Ebel, J. E., Chambers, D. W., Kafka, A. L., & Baglivo, J. A. (2007). Non-Poissonian Earthquake Clustering and the Hidden Markov Model as Bases for Earthquake Forecasting in California. <em>Seismological  Research Letters</em>, 78(1), 57-65
+    u: https://doi.org/10.1785/gssrl.78.1.57
+  - t: 'Gerstenberger, M. C., Jones, L. M., & Wiemer, S. (2007). Short-term Aftershock Probabilities: Case Studies in California. <em>Seismological  Research Letters</em>, 78(1), 66-77'
+    u: https://doi.org/10.1785/gssrl.78.1.66
+  - t: Helmstetter, A., Kagan, Y. Y., & Jackson, D. D. (2007). High-resolution Time-independent Grid-based Forecast for M >= 5 Earthquakes in California. <em>Seismological  Research Letters</em>, 78(1), 78-86
+    u: https://doi.org/10.1785/gssrl.78.1.78
+  - t: Holliday, J. R., Chen, C. c., Tiampo, K. F., Rundle, J. B., Turcotte, D. L., & Donnellan, A. (2007). A RELM Earthquake Forecast Based on Pattern Informatics. <em>Seismological  Research Letters</em>, 78(1), 87-93
+    u: https://doi.org/10.1785/gssrl.78.1.87
+  - t: Kagan, Y. Y., Jackson, D. D., & Rong, Y. (2007). A Testable Five-Year Forecast of Moderate and Large Earthquakes in Southern California Based on Smoothed Seismicity. <em>Seismological  Research Letters</em>, 78(1), 94-98
+    u: https://doi.org/10.1785/gssrl.78.1.94
+  - t: 'Petersen, M. D., Cao, T., Campbell, K. W., & Frankel, A. D. (2007). Time-independent and Time-dependent Seismic Hazard Assessment for the State of California: Uniform California Earthquake Rupture Forecast Model 1.0. <em>Seismological  Research Letters</em>, 78(1), 99-109'
+    u: https://doi.org/10.1785/gssrl.78.1.99
+  - t: Rhoades, D. A. (2007). Application of the EEPAS Model to Forecasting Earthquakes of Moderate Magnitude in Southern California. <em>Seismological  Research Letters</em>, 78(1), 110-115
+    u: https://doi.org/10.1785/gssrl.78.1.110
+  - t: Shen, Z. K., Jackson, D. D., & Kagan, Y. Y. (2007). Implications of Geodetic Strain Rate for Future Earthquakes, with a Five-Year Forecast of M5 Earthquakes in Southern California. <em>Seismological  Research Letters</em>, 78(1), 116-120
+    u: https://doi.org/10.1785/gssrl.78.1.116
+  - t: Ward, S. N. (2007). Methods for Evaluating Earthquake Potential and Likelihood in and around California. <em>Seismological  Research Letters</em>, 78(1), 121-133
+    u: https://doi.org/10.1785/gssrl.78.1.121
+  - t: 'Wiemer, S., & Schorlemmer, D. (2007). ALM: An Asperity-based Likelihood Model for California. <em>Seismological  Research Letters</em>, 78(1), 134-140'
+    u: https://doi.org/10.1785/gssrl.78.1.134

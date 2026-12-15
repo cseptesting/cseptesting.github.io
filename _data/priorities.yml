@@ -1,0 +1,8 @@
+- t: Simulation-based forecasts
+  x: Tests for forecasts given as synthetic earthquake catalogs, not only as expected rates.
+- t: Ensemble models
+  x: Statistical methods to combine several forecasting models into one forecast.
+- t: New forecasting algorithms
+  x: CSEP welcomes new forecasting models. Researchers interested in taking part can get in touch through GitHub.
+- t: Fault-based models
+  x: Procedures to evaluate fault-based forecasts such as UCERF3, used in seismic hazard analysis.

@@ -1,140 +1,130 @@
-# _data/people.yml
-- name: "Khawaja Muhammad Asim"
-  role: "PhD Student - GFZ Potsdam"
-  image: "/assets/images/people/asim_photo.jpg"
-  contact: "khawaja@gfz-potsdam.de"
-
-- name: "Han Bao"
-  role: "PhD Student - University of California, Los Angeles"
-  image: "/assets/images/people/HanBao.jpeg"
-  contact: "hbrandon@ucla.edu"
-
-- name: "Kirsty Bayliss, Ph.D."
-  role: "Postdoctoral Research Associate - University of Edinburgh, UK"
-  image: "/assets/images/people/Kirsty_photo-1.jpg"
-  contact: "Kirsty.Bayliss@ed.ac.uk"
-
-- name: "Toño Bayona, Ph.D."
-  role: "Leverhulme Early Career Fellow - University of Bristol"
-  image: "/assets/images/people/Jose_Bayona.jpg"
-  contact: "jose.bayona@bristol.ac.uk"
-
-- name: "Emanuele Biondini, Ph.D."
-  role: "Research Fellow - Department of Physics and Astronomy, Geophysics Section - University of Bologna"
-  image: "/assets/images/people/Emanuele_Biondini.jpg"
-  contact: "emanuele.biondini2@unibo.it"
-
-- name: "Zijian Cui, Ph.D."
-  role: "Academic Visitor - University of Bristol, Associate Research Fellow - Institute of Earthquake Forecasting, CEA"
-  image: "/assets/images/people/Zijian_Cui.png"
-  contact: "zijian.cui@bristol.ac.uk"
-
-- name: "Kenny Graham, Ph.D."
-  role: "Geophysical Statistician - GNS Science"
-  image: "/assets/images/people/Kenny_Graham.png"
-  contact: "k.graham@gns.cri.nz"
-
-- name: "Marcus Herrmann, Ph.D."
-  role: "Postdoctoral Scholar - University of Naples, Federico II (Italy)"
-  image: "/assets/images/people/pp_Herrmann.jpg"
-  contact: "marcus.herrmann@unina.it"
-
-- name: "Pablo Iturrieta Rebolledo"
-  role: "PhD Student - GFZ Potsdam"
-  image: "/assets/images/people/pablito.jpg"
-  contact: "pciturri@gfz-potsdam.de"
-
-- name: "David Jackson, Ph.D."
-  role: "Professor Emeritus - University of California, Los Angeles"
-  image: "/assets/images/people/David_Jackson.jpg"
-  contact: "djackson@ucla.edu"
-
-- name: "Thomas Jordan, Ph.D."
-  role: "W. M. Keck Foundation Professor of Earth Sciences - University of Southern California"
-  image: "/assets/images/people/jordan-picture-319-1535405280.jpg"
-  contact: "tjordan@usc.edu"
-
-- name: "Yue Liu, Ph.D."
-  role: "Associate Research Fellow - Institute of Earthquake Forecasting, CEA"
-  image: "/assets/images/people/Yue_Liu.png"
-  contact: "liuyue126liuyue@126.com"
-
-- name: "Philip J. Maechling"
-  role: "Associate Director for Information Technology - Statewide California Earthquake Center"
-  image: "/assets/images/people/pjm-picture-2192.jpg"
-  contact: "maechlin@usc.edu"
-
-- name: "Simone Mancini, Ph.D."
-  role: "Postdoctoral Researcher - University of Naples, Federico II (Italy)"
-  image: "/assets/images/people/simone-mancini-photo_001.jpg"
-  contact: "simone.mancini2@unina.it"
-
-- name: "Warner Marzocchi, Ph.D."
-  role: "Professor - University of Naples, Federico II (Italy)"
-  image: "/assets/images/people/warner_marzocchi.jpg"
-  contact: "warner.marzocchi@unina.it"
-
-- name: "Andy Michael, Ph.D."
-  role: "Research Geophysicist - U.S. Geological Survey"
-  image: "/assets/images/people/ajm-headshot-sept-2021-square.jpg"
-  contact: "ajmichael@usgs.gov"
-
-- name: "David Rhoades, Ph.D."
-  role: "Geophysical Statistician - GNS Science"
-  image: "/assets/images/people/david-rhodes-image.jpg"
-  contact: "d.rhoades@gns.cri.nz"
-
-- name: "William H. Savran, Ph.D."
-  role: "CSEP Researcher - University of Southern California"
-  image: "/assets/images/people/savran_picture-24016-1516207310.jpg"
-  contact: "wsavran@usc.edu"
-
-- name: "Max Schneider"
-  role: "Researcher Statistician - U.S. Geological Survey"
-  image: "/assets/images/people/Max_Schneider.jpg"
-  contact: "mschneider@usgs.gov"
-
-- name: "Danijel Schorlemmer, Ph.D."
-  role: "Scientist - Seismic Hazard and Risk Dynamics - GFZ Potsdam"
-  image: "/assets/images/people/danijel.jpg"
-  contact: "danijel.schorlemmer@gfz-potsdam.de"
-
-- name: "Margarita Segou, Ph.D."
-  role: "Earthquake Seismologist - British Geologist Survey"
-  image: "/assets/images/people/Margarita-Segou-IMG-2700-2.jpg"
-  contact: "msegou@bgs.ac.uk"
-
-- name: "Francesco Serafini"
-  role: "Senior Research Associate - University of Bristol"
-  image: "/assets/images/people/Francesco_Serafini-IMG_20200727_194205.jpg"
-  contact: "francesco.serafini@bristol.ac.uk"
-
-- name: "Fabio Silva"
-  role: "Computer Scientist - University of Southern California"
-  image: "/assets/images/people/photo_fabio_small2.png"
-  contact: "fsilva@usc.edu"
-
-- name: "Matteo Taroni"
-  role: "Researcher Seismologist - INGV, Rome, Italy"
-  image: "/assets/images/people/Photo_Taroni_CSEP.jpg"
-  contact: "matteo.taroni@ingv.it"
-
-- name: "Maximilian J. Werner, Ph.D."
-  role: "Associate Professor of Geophysics and Natural Hazards - University of Bristol"
-  image: "/assets/images/people/Max_Werner_ProfilePicture-1.jpg"
-  contact: "max.werner@bristol.ac.uk"
-
-- name: "Chen Yu"
-  role: "Engineer - China Earthquake Networks Center"
-  image: "/assets/images/people/Chen_Yu.png"
-  contact: "yuchen@seis.ac.cn"
-
-- name: "Shengfeng Zhang, Ph.D."
-  role: "Associate Research Fellow - Institute of Earthquake Forecasting, CEA"
-  image: "/assets/images/people/Shengfeng_Zhang.png"
-  contact: "zsf@@ief.ac.cn"
-
-- name: "Yongxian Zhang, Ph.D."
-  role: "Research Fellow - Institute of Earthquake Forecasting, CEA"
-  image: "/assets/images/people/Yongxian_Zhang.png"
-  contact: "yxzhseis@sina.com"
+- n: Khawaja Muhammad Asim
+  r: Data Manager
+  i: Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB), Potsdam
+  img: /assets/images/people/asim_photo.jpg
+  sk: Asim
+- n: Kirsty Bayliss
+  r: Seismic Hazard Scientist
+  i: GEM Foundation, Pavia
+  img: /assets/images/people/Kirsty_photo-1.jpg
+  sk: Bayliss
+- n: Toño Bayona
+  r: Leverhulme Early Career Fellow
+  i: University of Bristol
+  img: /assets/images/people/Jose_Bayona.jpg
+  sk: Bayona
+- n: Emanuele Biondini
+  r: Research Fellow
+  i: University of Pisa
+  img: /assets/images/people/Emanuele_Biondini.jpg
+  sk: Biondini
+- n: Zijian Cui
+  r: Associate Research Fellow
+  i: Institute of Earthquake Forecasting, CEA
+  img: /assets/images/people/Zijian_Cui.jpg
+  sk: Cui
+- n: Kenny Graham
+  r: Team Leader, Earthquake Physics and Statistics
+  i: Earth Sciences New Zealand
+  img: /assets/images/people/Kenny_Graham.jpg
+  sk: Graham
+- n: Marcus Herrmann
+  r: Researcher
+  i: University of Naples Federico II
+  img: /assets/images/people/pp_Herrmann.jpg
+  sk: Herrmann
+- n: Pablo Iturrieta
+  r: Postdoctoral Researcher
+  i: GFZ Helmholtz Centre for Geosciences, Potsdam
+  img: /assets/images/people/pablito.jpg
+  sk: Iturrieta
+- n: Thomas Jordan
+  r: University Professor Emeritus
+  i: University of Southern California
+  img: /assets/images/people/jordan-picture-319-1535405280.jpg
+  sk: Jordan
+- n: Yue Liu
+  r: Associate Research Fellow
+  i: Institute of Earthquake Forecasting, CEA
+  img: /assets/images/people/Yue_Liu.jpg
+  sk: Liu
+- n: Philip J. Maechling
+  r: Associate Director for Information Technology
+  i: Statewide California Earthquake Center
+  img: /assets/images/people/pjm-picture-2192.jpg
+  sk: Maechling
+- n: Simone Mancini
+  r: Postdoctoral Researcher
+  i: Scuola Superiore Meridionale, Naples
+  img: /assets/images/people/simone-mancini-photo_001.jpg
+  sk: Mancini
+- n: Warner Marzocchi
+  r: Professor of Geophysics
+  i: University of Naples Federico II
+  img: /assets/images/people/warner_marzocchi.jpg
+  sk: Marzocchi
+- n: Andy Michael
+  r: Research Geophysicist
+  i: U.S. Geological Survey
+  img: /assets/images/people/ajm-headshot-sept-2021-square.jpg
+  sk: Michael
+- n: David Rhoades
+  r: Emeritus Scientist
+  i: Earth Sciences New Zealand
+  img: /assets/images/people/david-rhodes-image.jpg
+  sk: Rhoades
+- n: William H. Savran
+  r: Network Manager
+  i: Nevada Seismological Laboratory, University of Nevada, Reno
+  img: /assets/images/people/savran_picture-24016-1516207310.jpg
+  sk: Savran
+- n: Max Schneider
+  r: Research Statistician
+  i: U.S. Geological Survey
+  img: /assets/images/people/Max_Schneider.jpg
+  sk: Schneider
+- n: Danijel Schorlemmer
+  r: Seismic Risk and Seismology Researcher
+  i: Swiss Seismological Service, ETH Zürich
+  img: /assets/images/people/danijel.jpg
+  sk: Schorlemmer
+- n: Margarita Segou
+  r: Seismologist
+  i: British Geological Survey
+  img: /assets/images/people/Margarita-Segou-IMG-2700-2.jpg
+  sk: Segou
+- n: Francesco Serafini
+  r: Seismic Hazard Scientist
+  i: GEM Foundation, Pavia
+  img: /assets/images/people/Francesco_Serafini-IMG_20200727_194205.jpg
+  sk: Serafini
+- n: Fabio Silva
+  r: Computer Scientist
+  i: Statewide California Earthquake Center, USC
+  img: /assets/images/people/photo_fabio_small2.jpg
+  sk: Silva
+- n: Matteo Taroni
+  r: Seismologist
+  i: INGV, Italy
+  img: /assets/images/people/Photo_Taroni_CSEP.jpg
+  sk: Taroni
+- n: Maximilian J. Werner
+  r: Associate Professor of Geophysics and Natural Hazards
+  i: University of Bristol
+  img: /assets/images/people/Max_Werner_ProfilePicture-1.jpg
+  sk: Werner
+- n: Chen Yu
+  r: Engineer
+  i: China Earthquake Networks Center
+  img: /assets/images/people/Chen_Yu.jpg
+  sk: Chen
+- n: Shengfeng Zhang
+  r: Associate Research Fellow
+  i: Institute of Earthquake Forecasting, CEA
+  img: /assets/images/people/Shengfeng_Zhang.jpg
+  sk: Zhang
+- n: Yongxian Zhang
+  r: Research Fellow
+  i: Institute of Earthquake Forecasting, CEA
+  img: /assets/images/people/Yongxian_Zhang.jpg
+  sk: Zhang
