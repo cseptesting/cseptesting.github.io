@@ -5,11 +5,12 @@ description: >-
   CSEP runs prospective, reproducible experiments to evaluate earthquake
   forecasting models.
 baseurl: ""
-url: https://www.cseptesting.org
+url: https://cseptesting.org
 github_username: cseptesting
 
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
 
 defaults:
   - scope:
