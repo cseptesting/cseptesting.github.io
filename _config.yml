@@ -4,7 +4,7 @@ email: scec-software@usc.edu
 description: >-
   CSEP runs prospective, reproducible experiments to evaluate earthquake
   forecasting models.
-baseurl: "/cseptesting.github.io"
+baseurl: ""
 url: https://www.cseptesting.org
 github_username: cseptesting
 
